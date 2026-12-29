@@ -1,0 +1,519 @@
+{
+  "photo": "media/fay-profile.jpg",
+  "logos": {
+    "dobujack": "media/logos/dobujack.jpg",
+    "egc": "media/logos/egc.jpg",
+    "mekari": "media/logos/mekari.jpg",
+    "motus": "media/logos/motus.jpg",
+    "mxcgoods": "media/logos/mxcgoods.jpg",
+    "nora-borders": "media/logos/nora-borders.jpg",
+    "nora-whstl": "media/logos/nora-whstl.jpg",
+    "pandarin": "media/logos/pandarin.jpg",
+    "richpanda": "media/logos/richpanda.jpg",
+    "vinedrip": "media/logos/vinedrip.jpg"
+  },
+  "works": {
+    "vinedrip": {
+      "photo": [
+        "media/works/vinedrip/photo/01-VDM.jpg",
+        "media/works/vinedrip/photo/02-VDM.jpg",
+        "media/works/vinedrip/photo/03-VDM.jpg",
+        "media/works/vinedrip/photo/04-VDM.jpg",
+        "media/works/vinedrip/photo/05-VDM.jpg",
+        "media/works/vinedrip/photo/06-VDM.jpg",
+        "media/works/vinedrip/photo/07-VDM.jpg",
+        "media/works/vinedrip/photo/08-VDM.jpg",
+        "media/works/vinedrip/photo/09-VDM.jpg",
+        "media/works/vinedrip/photo/10-VDM.jpg",
+        "media/works/vinedrip/photo/11-VDM.jpg",
+        "media/works/vinedrip/photo/12-VDM.jpg",
+        "media/works/vinedrip/photo/13-VDM.png",
+        "media/works/vinedrip/photo/14-VDM.png",
+        "media/works/vinedrip/photo/15-VDM.png",
+        "media/works/vinedrip/photo/16-VDM.png",
+        "media/works/vinedrip/photo/17-VDM.png",
+        "media/works/vinedrip/photo/18-VDM.png",
+        "media/works/vinedrip/photo/19-VDM.jpg",
+        "media/works/vinedrip/photo/20-VDM.jpg",
+        "media/works/vinedrip/photo/21-VDM.jpg",
+        "media/works/vinedrip/photo/22-VDM.jpg",
+        "media/works/vinedrip/photo/23-VDM.jpg",
+        "media/works/vinedrip/photo/24-VDM.jpg",
+        "media/works/vinedrip/photo/25-VDM.jpg"
+      ],
+      "video": [
+        {
+          "src": "https://drive.google.com/file/d/1RMINbFDeHfcAlmvyUwFkPBqvZr2_kIOP/view?usp=sharing",
+          "type": "video",
+          "title": "Motel Fluffy All Colorway - Story"
+        }
+      ],
+      "motion": [
+        {
+          "src": "https://drive.google.com/file/d/1Ip0ryUx_Xe5RYmNG2n6GPaCND5Zm5234/view?usp=sharing",
+          "type": "video",
+          "title": "Vinedrip Masterpiece - Baggy Wavy Collection"
+        },
+        {
+          "src": "https://drive.google.com/file/d/15PfQFL84OJF-xQyoYHiP9eoh8hzhUOBu/view?usp=sharing",
+          "type": "video",
+          "title": "Vinedrip Masterpiece - Fresco Dragon Collection"
+        },
+        {
+          "src": "https://drive.google.com/file/d/17QnR-NmBoUy20GzZDBoLYlUZnS7dMjR_/view?usp=sharing",
+          "type": "video",
+          "title": "Vinedrip Masterpiece - Neo Madeira Bag - Collection"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1KNnF04ZKiOZlboDmOw69-zgodwtW6xAD/view?usp=sharing",
+          "type": "video",
+          "title": "Vinedrip Masterpiece - Neo Son Ho Loafers - Collection"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1ZODTxxpUVVXdTMvT60_x6Tlay9xK-YwI/view?usp=sharing",
+          "type": "video",
+          "title": "Vinedrip Masterpiece - Neo Seldom - Collection"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1F8fsoj-YugIzCwvNASGJp0OOYzCrWBDE/view?usp=sharing",
+          "type": "video",
+          "title": "Vinedrip Masterpiece - Orbit Jacket - Collection"
+        }
+      ],
+      "social": [
+        "media/works/vinedrip/social/Calma Boardshort.jpg",
+        "media/works/vinedrip/social/Flatlay - Shell Tracktop Jacket.jpg",
+        "media/works/vinedrip/social/Fresco Dragon Black On Black clogs.jpg",
+        "media/works/vinedrip/social/Fresco light cream clogs.jpg",
+        "media/works/vinedrip/social/Fresco Sirah Clogs.jpg",
+        "media/works/vinedrip/social/Halfy Snake - Flatlay.jpg",
+        "media/works/vinedrip/social/Zulkha Braids Light Cream.jpg"
+      ]
+    },
+    "richpanda": {
+      "video": [
+        {
+          "src": "https://drive.google.com/file/d/1_-18uA8oJLT_YTPn7-Y5swaDjA9vWUGl/view?usp=sharing",
+          "type": "video",
+          "title": "Richpanda Aquarium Reveal from Limas Fiberindo"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1uYcqFwHepSfUXWzkguWyh9mTQQOdHH_q/view?usp=sharing",
+          "type": "video",
+          "title": "Richpanda 80% Project Aquarium"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1ibBbuotpDni7UVpDt67jD0IL3jXDu7h0/view?usp=sharing",
+          "type": "video",
+          "title": "Richpanda Goldfish + Technology"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1_MUGg-6JI6hblmgY3yVyrupZIyHVj64a/view?usp=sharing",
+          "type": "video",
+          "title": "Richpanda Cinematic Video"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1mXGAbpAsCgkQSfo3V9oCGdSax14-lwtQ/view?usp=sharing",
+          "type": "video",
+          "title": "Richpanda Fibertank Transformers Arrive"
+        }
+      ],
+      "motion": [
+        {
+          "src": "https://drive.google.com/file/d/1r-yawL3Q0wXwUSCoE_Xq0Wwr8i5vohCj/view?usp=sharing",
+          "type": "video",
+          "title": "RPGC S2 Coming Up"
+        },
+        {
+          "src": "https://drive.google.com/file/d/11vmi6YlqDoPusehcFlLoBZbjFgrkbBWm/view?usp=sharing",
+          "type": "video",
+          "title": "Welcome to Richpanda Communitu House - Videotron"
+        }
+      ],
+      "social": [
+        "media/works/richpanda/social/20 Slot Available - Single Image.png",
+        "media/works/richpanda/social/Christmas Giveaway.png",
+        "media/works/richpanda/social/Grooming Contenst Oranda Short Tail Show.png",
+        "media/works/richpanda/social/Grooming Contest - Special Guest.png",
+        "media/works/richpanda/social/Grooming Contest Judge - FEED.png",
+        "media/works/richpanda/social/Internal Grooming Contest Coming Up - Banner.png",
+        "media/works/richpanda/social/Official Partnership Farm - Single Image.png",
+        "media/works/richpanda/social/Paket Grooming Kloter 4 Rec.png",
+        "media/works/richpanda/social/Peserta Grooming Contest - FEED.png",
+        "media/works/richpanda/social/Power Star Pelet Available.png",
+        "media/works/richpanda/social/Richpanda Goldfish Pelet Power Star - Coming Soon.png",
+        "media/works/richpanda/social/Richpanda Internal Grooming Contest.png",
+        "media/works/richpanda/social/RPGC S2 Merch.png",
+        "media/works/richpanda/social/The Judge - RP Grooming Contest S2.png"
+      ]
+    },
+    "egc": {
+      "design": [
+        "media/works/egc/design/Groomers and Battle Team - Layout Map.png"
+      ],
+      "social": [
+        "media/works/egc/social/22 Champion.png",
+        "media/works/egc/social/A Trophy of the Champion.png",
+        "media/works/egc/social/Azukari Judge - FEED.png",
+        "media/works/egc/social/Azukari November 2026.png",
+        "media/works/egc/social/Battle Team Goldfish Championship May 2026 - Single Image.png",
+        "media/works/egc/social/Battle Team Open Recruitment Volunteer - Single Image.png",
+        "media/works/egc/social/Battle Team Registration Requirements - Single Image.png",
+        "media/works/egc/social/Jenis Ikan - Oranda Short Tail.png",
+        "media/works/egc/social/Merch.png",
+        "media/works/egc/social/The Judge of Battle Team - Single Image.png"
+      ]
+    },
+    "mekari": {
+      "photo": [
+        "media/works/mekari/photo/1.webp",
+        "media/works/mekari/photo/2.webp",
+        "media/works/mekari/photo/3.jpg",
+        "media/works/mekari/photo/4.webp"
+      ],
+      "video": [
+        {
+          "src": "https://drive.google.com/file/d/1mc0K7tfhapfiy8VIynQ4jtQZRZomCvO3/view?usp=sharing",
+          "type": "video",
+          "title": "Toko Mekari Meet With Pro Player Hardianus"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1_wG-Kd2W8MMOtx7wtvN4_lVFD3froqnd/view?usp=sharing",
+          "type": "video",
+          "title": "Toko Mekari Wilson Are Available"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1heR_bF-J6ZfcbsY_K5OTSaUuf3PnmdSh/view?usp=sharing",
+          "type": "video",
+          "title": "MXCGoods New Arrivals"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1TEjYRaWflmy2RgEJ_RxzyO11TssmhF3F/view?usp=sharing",
+          "type": "video",
+          "title": "Toko Mekari After Event at 3X3 Margo City"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1PQZBh6DXZdBWIix0t1ADT3PlSpk4-ypw/view?usp=sharing",
+          "type": "video",
+          "title": "Toko Mekari Landscape Shot with Hardianus 1"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1p1DykETkV4qmpSAsoRq7jcnXYEQvl0Mn/view?usp=sharing",
+          "type": "video",
+          "title": "Toko Mekari Landscape Shot with Hardianus 2"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1LzcMheKu-yTHyv3lP1uWgfZC1WHoZoev/view?usp=sharing",
+          "type": "video",
+          "title": "Toko Mekari Landscape Shot with Hardianus 3"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1QYTFxf7B2HC7eHsKZ4R58VHalnxkGTWG/view?usp=sharing",
+          "type": "video",
+          "title": "Toko Mekari Ads Last Day Slamdunk Event"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1maBfLRNVNFbUVOQ2-sIEjuONmQUnGob1/view?usp=sharing",
+          "type": "video",
+          "title": "Toko Mekari Vertical Shot with Priscilla Karen"
+        }
+      ],
+      "motion": [
+        {
+          "src": "https://drive.google.com/file/d/1-0L1dj_L6cqcv-KCewJTXM6zjBoGxvCo/view?usp=sharing",
+          "type": "video",
+          "title": "Toko Mekari - Battle With Pro Player"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1OgLYTiqPSppvXeYtY2dvZhxMOaeDUKfg/view?usp=sharing",
+          "type": "video",
+          "title": "Toko Mekari - Available at Hype Bali"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1r80tYfGrf0FhPwdmppmEm9b9DZHy3UDf/view?usp=sharing",
+          "type": "video",
+          "title": "Toko Mekari - Inspire and Aspire - CR7"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1zMeFzZsvuYqh-ix_3ZMtQqz0AYBvuPpN/view?usp=sharing",
+          "type": "video",
+          "title": "Toko Mekari - Kalian Kenal Ga? - Mike Tyson"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1pMzxRbuT8bfHU5Vz9oLpHTV9hFQ9-pii/view?usp=sharing",
+          "type": "video",
+          "title": "Toko Mekari - Educate - Pompa Bola"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1oMspC8o21m_ZzmDKZh7CRd-FK6QX9Vos/view?usp=sharing",
+          "type": "video",
+          "title": "Toko Mekari - Product - 80's Era"
+        }
+      ],
+      "social": [
+        "media/works/mekari/social/40pts.jpg",
+        "media/works/mekari/social/Avan.jpg",
+        "media/works/mekari/social/cenit.jpg",
+        "media/works/mekari/social/final.jpg",
+        "media/works/mekari/social/Flawless.jpg",
+        "media/works/mekari/social/Garnacho.jpg",
+        "media/works/mekari/social/Gervonta.jpg",
+        "media/works/mekari/social/har.jpg",
+        "media/works/mekari/social/Juve.jpg",
+        "media/works/mekari/social/mario.jpg",
+        "media/works/mekari/social/Messi.jpg",
+        "media/works/mekari/social/Newcastle.jpg",
+        "media/works/mekari/social/points club ! Memperkenalkan pemain kedua yang berhasil masuk ke IBL 2K Points Club sejak 2015  Sang 3 kali Local MVP, @abrahamdg_, kini resmi mencatatkan namanya dalam sejarah sebaga.jpg",
+        "media/works/mekari/social/prawi.jpg",
+        "media/works/mekari/social/rb.jpg",
+        "media/works/mekari/social/semi dewa.jpg",
+        "media/works/mekari/social/semifinal pj.jpg"
+      ]
+    },
+    "motus": {
+      "photo": [
+        "media/works/motus/photo/1.jpg",
+        "media/works/motus/photo/2.jpg",
+        "media/works/motus/photo/3.webp",
+        "media/works/motus/photo/4.webp",
+        "media/works/motus/photo/5.webp"
+      ],
+      "motion": [
+        {
+          "src": "https://drive.google.com/file/d/1hEO0qYnoX0lg-Rh6J7LOyk4Etskl8sT3/view?usp=sharing",
+          "type": "video",
+          "title": "Motus Indonesia - Isaiah Oversize Motion"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1Lc9LFjpkdnMXJn5Piy6rja29MwE4DuOp/view?usp=sharing",
+          "type": "video",
+          "title": "Motus Indonesia - Iverson Oversize Motion"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1yPOkA-rqAHf1DztovJ4urQ3OcvvezPdg/view?usp=sharing",
+          "type": "video",
+          "title": "Motus Indonesia - LeBron Oversize Motion"
+        },
+        {
+          "src": "https://drive.google.com/file/d/131y29MNv9Xkwah4H2IRhYq2E2-IODRjI/view?usp=sharing",
+          "type": "video",
+          "title": "Motus Indonesia - Summer Sandals Collection"
+        }
+      ],
+      "social": [
+        "media/works/motus/social/1.jpg",
+        "media/works/motus/social/2.jpg",
+        "media/works/motus/social/3.jpg",
+        "media/works/motus/social/4.jpg"
+      ]
+    },
+    "pandarin": {
+      "video": [
+        {
+          "src": "https://drive.google.com/file/d/1q59t3MDyth1sLwKt-SZzXTXLivR3b8gK/view?usp=sharing",
+          "type": "video",
+          "title": "123Shisha at Southbank Noir Bandung - Aftermovie"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1zUFROSE1u_wJPpgarhLZnA_Kiv5n2-w3/view?usp=sharing",
+          "type": "video",
+          "title": "123Shisha Opening at Hi Bandung"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1QR9aV9qboI1uAHsLNvpFXC2ll2BVcCmW/view?usp=sharing",
+          "type": "video",
+          "title": "123Shisha Vertical Video Southbank Noir Bandung"
+        },
+        {
+          "src": "https://drive.google.com/file/d/11c_ImW-L-cVrsU4NNzDSJXlgxQG7uRTq/view?usp=sharing",
+          "type": "video",
+          "title": "123Shisha Opening at Fullbelly Bogor"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1jcldqZzYL9CwFJk04_U4SwfcvvwenenU/view?usp=sharing",
+          "type": "video",
+          "title": "123Shisha Opening at Hermosa Jakarta"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1t-Rgb7H9otKnN-gZJB4rQc4zzZzxHf5f/view?usp=sharing",
+          "type": "video",
+          "title": "123Shisha Opening at Belviu Hotel Dejavu"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1sCLAGpbJyHIyE0cc4mdUmDhspk-zh0PN/view?usp=sharing",
+          "type": "video",
+          "title": "123Shisha at Southbank Anniversaty"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1Ao36xmiAuykoH0ngRtRloUaIAZfwo4nY/view?usp=sharing",
+          "type": "video",
+          "title": "123Shisha Opening at Tapalunia Jakarta"
+        }
+      ],
+      "motion": [
+        {
+          "src": "https://drive.google.com/file/d/1X9yNe0Y3fY6vvQ-e6uPLXZBR3aENEBDy/view?usp=sharing",
+          "type": "video",
+          "title": "123Shisha Promo Event Weird Genius at Southbank Noir"
+        },
+        {
+          "src": "https://drive.google.com/file/d/13IB9I6rVVvBWEqo_RgP4HbQP3NkK7KzU/view?usp=sharing",
+          "type": "video",
+          "title": "123Shisha Open Hour"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1FAiWnJBUygUgiJWaAvVQn_T1vcrTLq75/view?usp=sharing",
+          "type": "video",
+          "title": "123Shisha Promo Event Yummy Whisnu Santika at Southbank Noir"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1r0QH64FCeK7P_0EL6Ijl7aKbGINZIzUP/view?usp=sharing",
+          "type": "video",
+          "title": "123Shisha Promo Event Wukong at Southbank Noir"
+        }
+      ]
+    },
+    "nora-whstl": {
+      "video": [
+        {
+          "src": "https://drive.google.com/file/d/1Vq4j97i4p1oJL3szCr3-N-7P0Y_iJmaf/view?usp=sharing",
+          "type": "video",
+          "title": "WHSTL Campaign Video - Built to Last"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1vvNHpg9FeWr7AUJ4APo_aFHKcQZGKrGB/view?usp=sharing",
+          "type": "video",
+          "title": "WHSTL Campaign Video - Cardioverbass"
+        }
+      ],
+      "motion": [
+        {
+          "src": "https://drive.google.com/file/d/1lZQpa1117B7lOFAxEcE6ONydBY5bYLaw/view?usp=sharing",
+          "type": "video",
+          "title": "WHSTL Welcome 2022"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1oREUFUbAnAnpX-c-Mrxm23CBIZuUs_M4/view?usp=sharing",
+          "type": "video",
+          "title": "WHSTL New Arrivals"
+        },
+        {
+          "src": "https://drive.google.com/file/d/11bm7vQh47ynezPIDfxe4tp3fhG3SpAv6/view?usp=sharing",
+          "type": "video",
+          "title": "WHSTL New Arrivals 2"
+        }
+      ],
+      "social": [
+        "media/works/nora-whstl/social/1.jpg",
+        "media/works/nora-whstl/social/2.webp",
+        "media/works/nora-whstl/social/3.webp",
+        "media/works/nora-whstl/social/4.webp",
+        "media/works/nora-whstl/social/5.webp",
+        "media/works/nora-whstl/social/6.webp",
+        "media/works/nora-whstl/social/7.webp",
+        "media/works/nora-whstl/social/8.webp",
+        "media/works/nora-whstl/social/9.webp"
+      ]
+    },
+    "nora-borders": {
+      "social": [
+        "media/works/nora-borders/social/1.webp",
+        "media/works/nora-borders/social/2.webp",
+        "media/works/nora-borders/social/3.webp",
+        "media/works/nora-borders/social/4.webp",
+        "media/works/nora-borders/social/5.webp",
+        "media/works/nora-borders/social/6.webp"
+      ]
+    },
+    "mxcgoods": {
+      "video": [
+        {
+          "src": "https://drive.google.com/file/d/1P-eowYKTxBumKHAb7Ggh001_pHAquo_E/view?usp=sharing",
+          "type": "video",
+          "title": "MXCGoods Product Cinematic 1"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1jxcatxMt4-T5Pkod4fHRsKDjt9QNjbF4/view?usp=sharing",
+          "type": "video",
+          "title": "MXCGoods Product Unbeatable"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1heR_bF-J6ZfcbsY_K5OTSaUuf3PnmdSh/view?usp=sharing",
+          "type": "video",
+          "title": "MXCGoods New Arrivals"
+        }
+      ],
+      "motion": [
+        {
+          "src": "https://drive.google.com/file/d/1s9R1qcMxnXiwJ0MK3vsAbZhQ9Z7VZlT2/view?usp=sharing",
+          "type": "video",
+          "title": "MXCGoods T-shirt Graphic Reveal"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1_RDJzVI47ePlLnA85HBcAljcxibZWGLq/view?usp=sharing",
+          "type": "video",
+          "title": "MXCGoods - Boardshort Collection"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1DcYYWZNiMkC3Gpr8AEdwW_TgxiQ-bZZY/view?usp=sharing",
+          "type": "video",
+          "title": "MXCGoods Kobe Bryan Tee"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1o3Q6SSolet7lvKTMPqm5Sbl4jQc1WDfq/view?usp=sharing",
+          "type": "video",
+          "title": "MXCGoods Mixtape"
+        },
+        {
+          "src": "https://drive.google.com/file/d/1nSugb0ufUzyU6fQqTxGpYiZSM_71iDx6/view?usp=sharing",
+          "type": "video",
+          "title": "MXCGoods Shop at Website"
+        }
+      ],
+      "social": [
+        "media/works/mxcgoods/social/1.webp",
+        "media/works/mxcgoods/social/2.webp",
+        "media/works/mxcgoods/social/3.jpg",
+        "media/works/mxcgoods/social/4.webp",
+        "media/works/mxcgoods/social/5.webp",
+        "media/works/mxcgoods/social/6.webp",
+        "media/works/mxcgoods/social/7.webp",
+        "media/works/mxcgoods/social/8.jpg",
+        "media/works/mxcgoods/social/9.jpg"
+      ]
+    },
+    "dobujack": {
+      "photo": [
+        "media/works/dobujack/photo/1.jpg",
+        "media/works/dobujack/photo/2.jpg",
+        "media/works/dobujack/photo/3.jpg",
+        "media/works/dobujack/photo/4.jpg",
+        "media/works/dobujack/photo/5.jpg",
+        "media/works/dobujack/photo/6.jpg",
+        "media/works/dobujack/photo/7.jpg",
+        "media/works/dobujack/photo/8.jpg",
+        "media/works/dobujack/photo/9.jpg"
+      ],
+      "design": [
+        "media/works/dobujack/design/Bloody Geisha.jpg",
+        "media/works/dobujack/design/Different Block.jpg",
+        "media/works/dobujack/design/Dullahan.jpg",
+        "media/works/dobujack/design/Evacuation.jpg",
+        "media/works/dobujack/design/Fallen Seraph.jpg",
+        "media/works/dobujack/design/Genuflexion.jpg",
+        "media/works/dobujack/design/Helena.jpg",
+        "media/works/dobujack/design/Hypocrite.jpg",
+        "media/works/dobujack/design/Impostor.jpg",
+        "media/works/dobujack/design/Inugami.jpg",
+        "media/works/dobujack/design/Limitless.jpg",
+        "media/works/dobujack/design/Mutant Geisha.jpg",
+        "media/works/dobujack/design/phasmophobia.jpg",
+        "media/works/dobujack/design/propaganda.jpg",
+        "media/works/dobujack/design/Reincarnation.jpg",
+        "media/works/dobujack/design/roger.jpg",
+        "media/works/dobujack/design/self-hazard.jpg"
+      ]
+    }
+  },
+  "selfProjects": []
+}
